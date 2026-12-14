@@ -1,0 +1,91 @@
+﻿language,spaml_word,corrected_word,carry_over_spaml_data,correction
+ar,تجربة - قام بتجارب,تجربة,TRUE,entry with two forms or an explanation cut to one form
+ar,منعطف _ دور,منعطف,TRUE,entry with two forms or an explanation cut to one form
+ar,الذي - التي,الذي,TRUE,entry with two forms or an explanation cut to one form
+ar,خلية - زنزانة,زنزانة,TRUE,entry with two forms or an explanation cut to one form
+ar,سطح - المظهر الخارجي,سطح,TRUE,entry with two forms or an explanation cut to one form
+ar,شفاء - يشفى,شفاء,TRUE,entry with two forms or an explanation cut to one form
+ar,قاتلة - مهلك,مهلك,TRUE,entry with two forms or an explanation cut to one form
+ar,وحي - الهام,إلهام,TRUE,"entry with two forms or an explanation cut to one form, written with the hamza (without it, the word can read as ""the important"")"
+ar,مسافه: بعد,مسافة,TRUE,entry with two forms or an explanation cut to one form
+ar,طوعا، بمحض ارادتك,طوعا,TRUE,entry with two forms or an explanation cut to one form
+ar,عقد، عشر سنوات,عقد,TRUE,entry with two forms or an explanation cut to one form
+ar,تقتيش,تفتيش,FALSE,spelling; most SPAML participants did not accept the typed string as a word
+ar,يخبار,إخبار,FALSE,spelling; most SPAML participants did not accept the typed string as a word
+ar,مراجع ,مراجع,TRUE,"stray space removed from the end of the word in all files; same word, so its data carries over"
+ar,عميل ,عميل,TRUE,"stray space removed from the end of the word in all files; same word, so its data carries over"
+br_pt,seqüestrar,sequestrar,TRUE,spelling without the diaeresis
+br_pt,seqüestrador,sequestrador,TRUE,spelling without the diaeresis
+da,financielt,finansielt,TRUE,spelling
+da,rettsag,retssag,TRUE,spelling
+de,reperatur,reparatur,TRUE,spelling
+el,εργασίααπέναντι από,απέναντι από,TRUE,garbled cue: two words run together
+he,פראנורמלית,פאראנורמלית,TRUE,spelling: standard spelling of paranormal (not checked by a Hebrew speaker)
+fa,آهسته. تدریجی,آهسته,TRUE,entry with two forms or an explanation cut to one form (not checked by a Farsi speaker)
+fa,تابش - تشعشع,تابش,TRUE,entry with two forms or an explanation cut to one form (not checked by a Farsi speaker)
+fa,درست است، واقعی,واقعی,TRUE,entry with two forms or an explanation cut to one form (not checked by a Farsi speaker)
+fa,کپی 🀄,کپی,TRUE,stray emoji removed (not checked by a Farsi speaker)
+fa,باج ‎‌گیری,باج‌گیری,TRUE,stray direction mark and space removed (not checked by a Farsi speaker)
+fa,پناه‌ گاه,پناهگاه,TRUE,"stray space removed and written as one joined word, the usual spelling (not checked by a Farsi speaker)"
+fa,مخاطره‌ آمیز,مخاطره‌آمیز,TRUE,stray space after the joiner removed (not checked by a Farsi speaker)
+fa,همه‌ گیری,همه‌گیری,TRUE,stray space after the joiner removed (not checked by a Farsi speaker)
+he,די. אן. אי.,"דנ""א",TRUE,"the abbreviation DNA written the standard Hebrew way, as the subtitles spell it (not checked by a Hebrew speaker)"
+hi,अभी - अभी,अभी-अभी,TRUE,spaced hyphen removed (reduplication written as one hyphenated word). Hindi list not yet checked by a Hindi speaker
+hi,कभी - कभी,कभी-कभी,TRUE,spaced hyphen removed (reduplication written as one hyphenated word). Hindi list not yet checked by a Hindi speaker
+hi,हाव - भाव,हाव-भाव,TRUE,spaced hyphen removed (reduplication written as one hyphenated word). Hindi list not yet checked by a Hindi speaker
+hi,छान - बीन करना,छानबीन,TRUE,spaced hyphen removed (reduplication written as one hyphenated word). Hindi list not yet checked by a Hindi speaker
+hi,छल्ला/घेरा,छल्ला,TRUE,entry with two forms (slash) cut to one word. Hindi list not yet checked by a Hindi speaker
+hi,मधुशाला /बार,मधुशाला,TRUE,entry with two forms (slash) cut to one word. Hindi list not yet checked by a Hindi speaker
+hi,पालन ​​करना,पालन करना,TRUE,stray zero-width spaces removed. Hindi list not yet checked by a Hindi speaker
+hi,शस्रशाला,शस्त्रशाला,TRUE,misspelling of शस्त्रशाला (armoury). Hindi list not yet checked by a Hindi speaker
+hi,भीड़,भीड़,TRUE,"one-piece letter ड़ (U+095C) respelled as ड + nukta, the form Unicode normalisation gives and the corpus holds. Hindi list not yet checked by a Hindi speaker"
+hi,नाड़ी,नाड़ी,TRUE,"one-piece letter ड़ (U+095C) respelled as ड + nukta, the form Unicode normalisation gives and the corpus holds. Hindi list not yet checked by a Hindi speaker"
+hi,जोड़,जोड़,TRUE,"one-piece letter ड़ (U+095C) respelled as ड + nukta, the form Unicode normalisation gives and the corpus holds. Hindi list not yet checked by a Hindi speaker"
+hi,गाड़ना,गाड़ना,TRUE,"one-piece letter ड़ (U+095C) respelled as ड + nukta, the form Unicode normalisation gives and the corpus holds. Hindi list not yet checked by a Hindi speaker"
+hi,खड़ा होना,खड़ा होना,TRUE,"one-piece letter ड़ (U+095C) respelled as ड + nukta, the form Unicode normalisation gives and the corpus holds. Hindi list not yet checked by a Hindi speaker"
+hi,मछली पकड़ना,मछली पकड़ना,TRUE,"one-piece letter ड़ (U+095C) respelled as ड + nukta, the form Unicode normalisation gives and the corpus holds. Hindi list not yet checked by a Hindi speaker"
+hi,ग्रहकक्ष,परिक्रमा,FALSE,"replaced by a single, commoner word; the old word was rare or two-form. Not yet checked by a Hindi speaker"
+hi,छांदना,जकड़ना,FALSE,"replaced by a single, commoner word; the old word was rare or two-form. Not yet checked by a Hindi speaker"
+hi,प्रसिद्ध अभिनेता/अभिनेत्री,सितारा,FALSE,"replaced by a single, commoner word; the old word was rare or two-form. Not yet checked by a Hindi speaker"
+fa,تاثير گذار,تاثیرگذار,TRUE,"same word entered twice, with and without a space; the one-word spelling is the one counted in the corpus. Not checked by a Farsi speaker"
+fa,گردن بند,گردنبند,TRUE,"same word entered twice, with and without a space; the one-word spelling is the one counted in the corpus. Not checked by a Farsi speaker"
+fa,عالی جناب,عالیجناب,TRUE,"same word entered twice, with and without a space; the one-word spelling is the one counted in the corpus. Not checked by a Farsi speaker"
+el,συναίσθηματικός,συναισθηματικός,TRUE,typo with two accents; its collected data goes with the correct spelling
+el,συγχαιρώ,συγχαίρω,TRUE,accent on the wrong syllable (not found in any corpus); its collected data goes with the standard spelling. Not checked by a Greek speaker
+hu,"játszma, meccs",meccs,TRUE,"entry with two forms cut to the commoner one; participants saw both words, and the data goes with meccs"
+hu,dzsezz,dzsessz,TRUE,misspelling of dzsessz (jazz); its data goes with the standard spelling. Most SPAML participants did not accept the misspelled form as a word
+fa,صفنانه,ناعادلانه,FALSE,"garbled entry (not a word) replaced; participants rejected it, so its responses are not carried over. Not checked by a Farsi speaker"
+hi,कॉग्नेक,ब्रांडी,FALSE,"transliteration of cognac that Hindi barely uses, replaced by brandy. Not checked by a Hindi speaker"
+es,América,américa,TRUE,Name lowercased so a capital does not mark the item.
+es,Atlántico,atlántico,TRUE,Name lowercased so a capital does not mark the item.
+es,Batman,batman,TRUE,Name lowercased so a capital does not mark the item.
+es,Boston,boston,TRUE,Name lowercased so a capital does not mark the item.
+es,César,césar,TRUE,Name lowercased so a capital does not mark the item.
+es,Julieta,julieta,TRUE,Name lowercased so a capital does not mark the item.
+es,Marte,marte,TRUE,Name lowercased so a capital does not mark the item.
+es,Nobel,nobel,TRUE,Name lowercased so a capital does not mark the item.
+es,Pacífico,pacífico,TRUE,Name lowercased so a capital does not mark the item.
+es,Roma,roma,TRUE,Name lowercased so a capital does not mark the item.
+es,Romeo,romeo,TRUE,Name lowercased so a capital does not mark the item.
+es,Sherlock,sherlock,TRUE,Name lowercased so a capital does not mark the item.
+es,Superman,superman,TRUE,Name lowercased so a capital does not mark the item.
+es,Venus,venus,TRUE,Name lowercased so a capital does not mark the item.
+es,Washington,washington,TRUE,Name lowercased so a capital does not mark the item.
+es,Watson,watson,TRUE,Name lowercased so a capital does not mark the item.
+es,África,áfrica,TRUE,Name lowercased so a capital does not mark the item.
+cs,César,césar,TRUE,Name lowercased so a capital does not mark the item.
+cs,Jůlie,jůlie,TRUE,Name lowercased so a capital does not mark the item.
+cs,Nobelova,nobelova,TRUE,Name lowercased so a capital does not mark the item.
+sl,Julija,julija,TRUE,Name lowercased so a capital does not mark the item.
+sl,Romeo,romeo,TRUE,Name lowercased so a capital does not mark the item.
+hi,खड़ा होना,इरेक्शन,FALSE,"Wrong word for ""erection"": it means ""to stand up"". Only the ""erection"" item changed; the same words are still used for ""stand"". Hindi list not yet checked by a Hindi speaker"
+hi,ओगाज़्म,ऑर्गेज्म,TRUE,"spelling: the r sound was missing from ""orgasm"". Hindi list not yet checked by a Hindi speaker"
+el,πρακτικός ,πρακτικός,TRUE,"stray non-breaking space removed from the end of the word; same word, so its data carries over"
+el,επιχείρηση ,επιχείρηση,TRUE,"stray non-breaking space removed from the end of the word; same word, so its data carries over"
+el,ρίσκο ,ρίσκο,TRUE,"stray non-breaking space removed from the end of the word; same word, so its data carries over"
+el,εγχειρίζω ,εγχειρίζω,TRUE,"stray non-breaking space removed from the end of the word; same word, so its data carries over"
+el,διηγούμαι ,διηγούμαι,TRUE,"stray non-breaking space removed from the end of the word; same word, so its data carries over"
+el,ανύπαντρος ,ανύπαντρος,TRUE,"stray non-breaking space removed from the end of the word; same word, so its data carries over"
+el,πάτος ,πάτος,TRUE,"stray non-breaking space removed from the end of the word; same word, so its data carries over"
+ja,護衛する　,護衛する,TRUE,"stray ideographic space removed from the end of the word in all files; same word, so its data carries over"
+el,oυάσιγκτoν,ουάσιγκτον,TRUE,"typed with two Latin o letters, which look the same as the Greek letter; same word, so its data carries over"
