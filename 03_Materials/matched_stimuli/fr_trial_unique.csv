@@ -95,8 +95,8 @@ bas,hautbas,contrôlerbas,haut,contrôler
 baseball,stadebaseball,angebaseball,stade,ange
 bataille,guerrebataille,sherlockbataille,guerre,sherlock
 bataillon,régimentbataillon,cannellebataillon,régiment,cannelle
-bateau,équipagebateau,finalementbateau,équipage,finalement
-bateau.1,sous-marinbateau,vivrebateau,sous-marin,vivre
+bateau,sous-marinbateau,finalementbateau,sous-marin,finalement
+bateau.1,équipagebateau,vivrebateau,équipage,vivre
 batman,supermanbatman,reposbatman,superman,repos
 beau,mignonbeau,cerclebeau,mignon,cercle
 beauté,charmebeauté,envelopperbeauté,charme,envelopper
@@ -710,8 +710,8 @@ primaire,secondaireprimaire,hommeprimaire,secondaire,homme
 prince,princesseprince,calendrierprince,princesse,calendrier
 prison,celluleprison,préparationprison,cellule,préparation
 prisonnier,otageprisonnier,potinsprisonnier,otage,potins
-prix,nobelprix,égliseprix,nobel,église
-prix.1,valeurprix,royalprix,valeur,royal
+prix,nobelprix,royalprix,nobel,royal
+prix.1,valeurprix,égliseprix,valeur,église
 probable,probabilitéprobable,regarderprobable,probabilité,regarder
 probablement,peut-êtreprobablement,cielprobablement,peut-être,ciel
 problème,difficultéproblème,décèsproblème,difficulté,décès
@@ -904,8 +904,8 @@ tornade,ouragantornade,esclavetornade,ouragan,esclave
 tortue,escargottortue,processustortue,escargot,processus
 torturer,tourmentertorturer,unetorturer,tourmenter,une
 toujours,déjàtoujours,carrièretoujours,déjà,carrière
-toujours.1,éterneltoujours,naissancetoujours,éternel,naissance
-toujours.2,jamaistoujours,supporttoujours,jamais,support
+toujours.1,jamaistoujours,naissancetoujours,jamais,naissance
+toujours.2,éterneltoujours,supporttoujours,éternel,support
 traditionnel,modernetraditionnel,secondetraditionnel,moderne,seconde
 tragique,tristetragique,sûrtragique,triste,sûr
 traitement,thérapietraitement,placetraitement,thérapie,place

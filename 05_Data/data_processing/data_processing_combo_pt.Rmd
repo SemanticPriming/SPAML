@@ -1103,20 +1103,6 @@ Priming is defined as the subtraction of average z-scored related response laten
 
 # Calculate Statistics ----------------------------------------------------
   
-  priming_trial_paired <- priming_Z %>% 
-  select(word_combo, cue_word, type, target_word) %>% 
-  unique() %>% 
-  arrange(target_word, type) %>% 
-  group_by(type) %>% 
-  mutate(target_word_unique = make.unique(target_word)) %>% 
-  ungroup() %>%
-  pivot_wider(
-    names_from = "type", 
-    id_cols = "target_word_unique", 
-    values_from = c("word_combo", "cue_word", "target_word")
-  ) %>% 
-  select(-target_word_related, -target_word_unrelated) %>% 
-  export(., file = "../../03_Materials/matched_stimuli/pt_trial_unique.csv")
   
   priming_Z_summary <- priming_Z %>% 
   ##group them by target word and condition related/unrelated
@@ -1131,7 +1117,7 @@ Priming is defined as the subtraction of average z-scored related response laten
     # merge with the number of trials data
     left_join(pt_num_trials, by = c("word_combo" = "word_combo")) %>% 
     # deal with duplicates because of translation
-    arrange(target_word, type) %>% 
+    arrange(target_word, type, word_combo) %>% 
       group_by(type) %>% 
       mutate(target_word_unique = make.unique(target_word)) %>% 
     ungroup() %>% 
@@ -1181,7 +1167,7 @@ Priming is defined as the subtraction of average z-scored related response laten
             seZ_RT = sd(target_Z_RT, na.rm = T)/sqrt(length(na.omit(target_Z_RT))),
             .groups = "keep") %>% 
     # deal with duplicates because of translation
-    arrange(target_word, type) %>% 
+    arrange(target_word, type, word_combo) %>% 
       group_by(type) %>% 
       mutate(target_word_unique = make.unique(target_word)) %>% 
     ungroup() %>% 
@@ -1209,7 +1195,7 @@ Priming is defined as the subtraction of average z-scored related response laten
     # merge with the number of trials data
     left_join(pt_num_trials, by = c("word_combo" = "word_combo")) %>% 
     # deal with duplicates because of translation
-    arrange(target_word, type) %>% 
+    arrange(target_word, type, word_combo) %>% 
       group_by(type) %>% 
       mutate(target_word_unique = make.unique(target_word)) %>% 
     ungroup() %>% 
@@ -1307,20 +1293,6 @@ write.csv(priming_Z_summary_no3.0, "output_data/priming_data/pt_combo_prime_summ
 
 # Calculate Statistics ----------------------------------------------------
   
-  priming_trial_paired <- priming_Z %>% 
-  select(word_combo, cue_word, type, target_word) %>% 
-  unique() %>% 
-  arrange(target_word, type) %>% 
-  group_by(type) %>% 
-  mutate(target_word_unique = make.unique(target_word)) %>% 
-  ungroup() %>%
-  pivot_wider(
-    names_from = "type", 
-    id_cols = "target_word_unique", 
-    values_from = c("word_combo", "cue_word", "target_word")
-  ) %>% 
-  select(-target_word_related, -target_word_unrelated) %>% 
-  export(., file = "../../03_Materials/matched_stimuli/br_pt_trial_unique.csv")
   
   priming_Z_summary <- priming_Z %>% 
   ##group them by target word and condition related/unrelated
@@ -1335,7 +1307,7 @@ write.csv(priming_Z_summary_no3.0, "output_data/priming_data/pt_combo_prime_summ
     # merge with the number of trials data
     left_join(br_pt_num_trials, by = c("word_combo" = "word_combo")) %>% 
     # deal with duplicates because of translation
-    arrange(target_word, type) %>% 
+    arrange(target_word, type, word_combo) %>% 
       group_by(type) %>% 
       mutate(target_word_unique = make.unique(target_word)) %>% 
     ungroup() %>% 
@@ -1385,7 +1357,7 @@ write.csv(priming_Z_summary_no3.0, "output_data/priming_data/pt_combo_prime_summ
             seZ_RT = sd(target_Z_RT, na.rm = T)/sqrt(length(na.omit(target_Z_RT))),
             .groups = "keep") %>% 
     # deal with duplicates because of translation
-    arrange(target_word, type) %>% 
+    arrange(target_word, type, word_combo) %>% 
       group_by(type) %>% 
       mutate(target_word_unique = make.unique(target_word)) %>% 
     ungroup() %>% 
@@ -1413,7 +1385,7 @@ write.csv(priming_Z_summary_no3.0, "output_data/priming_data/pt_combo_prime_summ
     # merge with the number of trials data
     left_join(br_pt_num_trials, by = c("word_combo" = "word_combo")) %>% 
     # deal with duplicates because of translation
-    arrange(target_word, type) %>% 
+    arrange(target_word, type, word_combo) %>% 
       group_by(type) %>% 
       mutate(target_word_unique = make.unique(target_word)) %>% 
     ungroup() %>% 
@@ -1607,7 +1579,7 @@ write.csv(priming_Z_summary_no3.0, "output_data/priming_data/br_pt_combo_prime_s
     # merge with the number of trials data
     left_join(pt_num_trials, by = c("word_combo" = "word_combo")) %>% 
     # deal with duplicates because of translation
-    arrange(target_word, type) %>% 
+    arrange(target_word, type, word_combo) %>% 
       group_by(type) %>% 
       mutate(target_word_unique = make.unique(target_word)) %>% 
     ungroup() %>% 
@@ -1657,7 +1629,7 @@ write.csv(priming_Z_summary_no3.0, "output_data/priming_data/br_pt_combo_prime_s
             seZ_RT = sd(target_Z_RT, na.rm = T)/sqrt(length(na.omit(target_Z_RT))),
             .groups = "keep") %>% 
     # deal with duplicates because of translation
-    arrange(target_word, type) %>% 
+    arrange(target_word, type, word_combo) %>% 
       group_by(type) %>% 
       mutate(target_word_unique = make.unique(target_word)) %>% 
     ungroup() %>% 
@@ -1685,7 +1657,7 @@ write.csv(priming_Z_summary_no3.0, "output_data/priming_data/br_pt_combo_prime_s
     # merge with the number of trials data
     left_join(pt_num_trials, by = c("word_combo" = "word_combo")) %>% 
     # deal with duplicates because of translation
-    arrange(target_word, type) %>% 
+    arrange(target_word, type, word_combo) %>% 
       group_by(type) %>% 
       mutate(target_word_unique = make.unique(target_word)) %>% 
     ungroup() %>% 
@@ -1796,7 +1768,7 @@ write.csv(priming_Z_summary_no3.0, "output_data/priming_data/pt_combo_answered_p
     # merge with the number of trials data
     left_join(br_pt_num_trials, by = c("word_combo" = "word_combo")) %>% 
     # deal with duplicates because of translation
-    arrange(target_word, type) %>% 
+    arrange(target_word, type, word_combo) %>% 
       group_by(type) %>% 
       mutate(target_word_unique = make.unique(target_word)) %>% 
     ungroup() %>% 
@@ -1846,7 +1818,7 @@ write.csv(priming_Z_summary_no3.0, "output_data/priming_data/pt_combo_answered_p
             seZ_RT = sd(target_Z_RT, na.rm = T)/sqrt(length(na.omit(target_Z_RT))),
             .groups = "keep") %>% 
     # deal with duplicates because of translation
-    arrange(target_word, type) %>% 
+    arrange(target_word, type, word_combo) %>% 
       group_by(type) %>% 
       mutate(target_word_unique = make.unique(target_word)) %>% 
     ungroup() %>% 
@@ -1874,7 +1846,7 @@ write.csv(priming_Z_summary_no3.0, "output_data/priming_data/pt_combo_answered_p
     # merge with the number of trials data
     left_join(br_pt_num_trials, by = c("word_combo" = "word_combo")) %>% 
     # deal with duplicates because of translation
-    arrange(target_word, type) %>% 
+    arrange(target_word, type, word_combo) %>% 
       group_by(type) %>% 
       mutate(target_word_unique = make.unique(target_word)) %>% 
     ungroup() %>% 
@@ -1926,4 +1898,12 @@ write.csv(priming_Z_summary_no2.5, "output_data/priming_data/br_pt_combo_answere
 write.csv(priming_Z_summary_no3.0, "output_data/priming_data/br_pt_combo_answered_prime_summary_no3.0.csv", row.names = F)
 ```
 
+### Cue Columns
 
+Adds the cue of each condition to the priming summaries, and numbers repeated targets in the pair list the same way.
+
+```{r cue_columns}
+source("add_cue_columns.R")
+add_cue_columns("pt_combo")
+add_cue_columns("br_pt_combo")
+```

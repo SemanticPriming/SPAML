@@ -118,8 +118,8 @@ dél,éjféldél,kémdél,éjfél,kém
 díj,nobeldíj,templomdíj,nobel,templom
 düh,haragdüh,banándüh,harag,banán
 ebéd,falatozásebéd,radarebéd,falatozás,radar
-egyedi,különlegesegyedi,építkezésegyedi,különleges,építkezés
-egyedi.1,személyegyedi,kardegyedi,személy,kard
+egyedi,különlegesegyedi,kardegyedi,különleges,kard
+egyedi.1,személyegyedi,építkezésegyedi,személy,építkezés
 egyenruha,jelvényegyenruha,hízelegegyenruha,jelvény,hízeleg
 egyetem,főiskolaegyetem,csészeegyetem,főiskola,csésze
 egyetemi tanár,dékánegyetemi tanár,tiszteletegyetemi tanár,dékán,tisztelet
@@ -277,8 +277,8 @@ hadsereg,légióhadsereg,pirítóshadsereg,légió,pirítós
 hagyma,fokhagymahagyma,költségvetéshagyma,fokhagyma,költségvetés
 hagyományos,modernhagyományos,másodikhagyományos,modern,második
 hajnal,napnyugtahajnal,értékhajnal,napnyugta,érték
-hajó,legénységhajó,élőhajó,legénység,élő
-hajó.1,tengeralattjáróhajó,végülhajó,tengeralattjáró,végül
+hajó,legénységhajó,végülhajó,legénység,végül
+hajó.1,tengeralattjáróhajó,élőhajó,tengeralattjáró,élő
 hal,cápahal,kémiaihal,cápa,kémiai
 hall,hallgathall,pillangóhall,hallgat,pillangó
 hallucináció,illúzióhallucináció,jelenlegihallucináció,illúzió,jelenlegi
@@ -427,8 +427,8 @@ kemény,rágóskemény,teremtkemény,rágós,teremt
 kereskedő,kereskedelmikereskedő,egyensúlykereskedő,kereskedelmi,egyensúly
 keresztény,katolikuskeresztény,előrehaladkeresztény,katolikus,előrehalad
 kerítés,falkerítés,olvadkerítés,fal,olvad
-kerület,megyekerület,öldöklőkerület,megye,öldöklő
-kerület.1,sugárkerület,optimistakerület,sugár,optimista
+kerület,megyekerület,optimistakerület,megye,optimista
+kerület.1,sugárkerület,öldöklőkerület,sugár,öldöklő
 keverék,kombinációkeverék,novemberkeverék,kombináció,november
 kezelés,terápiakezelés,akadálykezelés,terápia,akadály
 kicsi,kiskicsi,fáziskicsi,kis,fázis
@@ -443,8 +443,8 @@ kiválaszt,választkiválaszt,táviratkiválaszt,választ,távirat
 kiállítás,galériakiállítás,hasmenéskiállítás,galéria,hasmenés
 klasszikus,tipikusklasszikus,klubklasszikus,tipikus,klub
 klinika,kórházklinika,rozsdásklinika,kórház,rozsdás
-kolostor,árvaházkolostor,feleletkolostor,árvaház,felelet
-kolostor.1,templomkolostor,karcoláskolostor,templom,karcolás
+kolostor,templomkolostor,feleletkolostor,templom,felelet
+kolostor.1,árvaházkolostor,karcoláskolostor,árvaház,karcolás
 kommunikáció,navigációkommunikáció,alázatoskommunikáció,navigáció,alázatos
 kommunista,rasszistakommunista,elülsőkommunista,rasszista,elülső
 kompletten,teljesenkompletten,jókompletten,teljesen,jó

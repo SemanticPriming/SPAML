@@ -38,7 +38,11 @@ codebook_data <- import("../data_processing/output_data/priming_data/sr_prime_su
 # cat(paste(names(codebook_data), collapse = " = '', \n"))
 
 var_label(codebook_data) <- list(
-  target_word_unique = 'The target word shown in the study - if the target was used multiple times due to translation, it was given a .NUMBER at the end to be able to match related to unrelated trials.', 
+  target_word_unique = 'The target word shown in the study - if the target was used in two pairs due to translation, the second has a .NUMBER at the end. The number follows the cues in character-code order, separately for related and unrelated cues, so use the cue_word columns to see which cues a row is for.', 
+  cue_word_related = 'The related cue whose trials give the _related values in this row.', 
+  cue_word_unrelated = 'The unrelated cue whose trials give the _unrelated values in this row.', 
+  word_combo_related = 'The related cue and target joined, as in the priming trials files.', 
+  word_combo_unrelated = 'The unrelated cue and target joined, as in the priming trials files.', 
   avgRT_related = 'The average response latency for related trials - using our exclusion rules for both targets and people. Trials: not too long < 3000 ms, not too short > 160ms, correctly answered; People: must be 18 years old, saw at least 100 trials, correctly answered at least 80% of the trials SEEN for files that just say priming_summary, and ANSWERED for files that use the word _answered_ in their file name.', 
   avgRT_unrelated = 'The average response latency for unrelated trials - using our exclusion rules for both targets and people. Trials: not too long < 3000 ms, not too short > 160ms, correctly answered; People: must be 18 years old, saw at least 100 trials, correctly answered at least 80% of the trials SEEN for files that just say priming_summary, and ANSWERED for files that use the word _answered_ in their file name.', 
   avgZ_RT_related = 'The average Z-scored response latency for related trials - using our exclusion rules for both targets and people. Trials: not too long < 3000 ms, not too short > 160ms, correctly answered; People: must be 18 years old, saw at least 100 trials, correctly answered at least 80% of the trials SEEN for files that just say priming_summary, and ANSWERED for files that use the word _answered_ in their file name.', 
