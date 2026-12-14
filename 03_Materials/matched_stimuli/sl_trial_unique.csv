@@ -9,7 +9,7 @@ aktivirajte,sprožiteaktivirajte,sprožite,skrbaktivirajte,skrb
 alarm,opozoriloalarm,opozorilo,nevednostalarm,nevednost
 alibi,motivalibi,motiv,nerazumnoalibi,nerazumno
 vesoljec,NLPvesoljec,NLP,žepvesoljec,žep
-ulica,kotulica,kot,povečatiulica,povečati
+ulica,avenijaulica,avenija,operiratiulica,operirati
 alfa,bravoalfa,bravo,industrijaalfa,industrija
 amerika,afrikaamerika,afrika,sidroamerika,sidro
 analiza,obdukcijaanaliza,obdukcija,dekleanaliza,dekle
@@ -238,16 +238,16 @@ hiter,počasenhiter,počasen,dvahiter,dva
 hitro,počasnohitro,počasno,strelhitro,strel
 hitrost,razdaljahitrost,razdalja,navdihnitihitrost,navdihniti
 hiv,aidshiv,aids,potrpežljivosthiv,potrpežljivost
-hladen,vročhladen,vroč,artefakthladen,artefakt
-sprehod,teksprehod,tek,fizikasprehod,fizika
+hladen,topelhladen,topel,tehnologijahladen,tehnologija
+sprehod,dremežsprehod,dremež,gotovinasprehod,gotovina
 hraniti,držatihraniti,držati,navdušenjehraniti,navdušenje
 hudič,angelhudič,angel,vprašanjehudič,vprašanje
 hvala,hvaleženhvala,hvaležen,sončni zahodhvala,sončni zahod
 hvaležnost,gostoljubnosthvaležnost,gostoljubnost,arzenalhvaležnost,arzenal
 igra,igratiigra,igrati,doligra,dol
 igrača,lutkaigrača,lutka,konzervativenigrača,konzervativen
-igralec,avtorigralec,avtor,jasnoigralec,jasno
-igralec.1,trenerigralec,trener,pečicaigralec,pečica
+igralec,avtorigralec,avtor,pečicaigralec,pečica
+igralec.1,trenerigralec,trener,jasnoigralec,jasno
 impresionirati,laskati seimpresionirati,laskati se,hrbteničenimpresionirati,hrbteničen
 obveščati,poročatiobveščati,poročati,strašljivoobveščati,strašljivo
 informacije,podatkiinformacije,podatki,kašeljinformacije,kašelj
@@ -328,7 +328,7 @@ kriza,situacijakriza,situacija,senzorkriza,senzor
 krut,brutalenkrut,brutalen,mnenjekrut,mnenje
 krutost,zlokrutost,zlo,junijkrutost,junij
 chef,kuharchef,kuhar,hrupchef,hrup
-hladen.1,topelhladen,topel,tehnologijahladen,tehnologija
+hladen.1,vročhladen,vroč,artefakthladen,artefakt
 kupec,prodajaleckupec,prodajalec,kožakupec,koža
 lačen,utrujenlačen,utrujen,programska opremalačen,programska oprema
 ladja,posadkaladja,posadka,živetiladja,živeti
@@ -356,7 +356,7 @@ lobanja,kostlobanja,kost,krateklobanja,kratek
 lokacija,krajlokacija,kraj,lezbijkalokacija,lezbijka
 lokalen,regijskilokalen,regijski,ranalokalen,rana
 loviti,sleditiloviti,slediti,odsevloviti,odsev
-prijeten,lepprijeten,lep,krogprijeten,krog
+prijeten,udobenprijeten,udoben,plezatiprijeten,plezati
 luknja,razpokaluknja,razpoka,pesnikluknja,pesnik
 mačka,pesmačka,pes,stresmačka,stres
 revija,playboyrevija,playboy,optimističenrevija,optimističen
@@ -397,18 +397,18 @@ moka,žitomoka,žito,tihmoka,tih
 moker,suhmoker,suh,tveganjemoker,tveganje
 monitor,zaslonmonitor,zaslon,pomladmonitor,pomlad
 morfij,aspirinmorfij,aspirin,krajmorfij,kraj
-morilec,plačanecmorilec,plačanec,zastavamorilec,zastava
+morilec,ubijalecmorilec,ubijalec,zastavamorilec,zastava
 mornarica,marinecmornarica,marinec,urgentenmornarica,urgenten
 motel,hotelmotel,hotel,kalibermotel,kaliber
 motiti,prekinitimotiti,prekiniti,orkanmotiti,orkan
 motor,zbiralnikmotor,zbiralnik,trpljenjemotor,trpljenje
 gora,hribgora,hrib,poslušatigora,poslušati
-možnost,priložnostmožnost,priložnost,dimmožnost,dim
-možnost.1,izbiramožnost,izbira,toastmožnost,toast
+možnost,izbiramožnost,izbira,dimmožnost,dim
+možnost.1,priložnostmožnost,priložnost,toastmožnost,toast
 mravlja,čebelamravlja,čebela,oknomravlja,okno
 mrtev,živmrtev,živ,vstavitimrtev,vstaviti
 mučenje,trpinčenjemučenje,trpinčenje,enamučenje,ena
-morilec.1,ubijalecmorilec,ubijalec,raziskavamorilec,raziskava
+morilec.1,plačanecmorilec,plačanec,raziskavamorilec,raziskava
 mutacija,evolucijamutacija,evolucija,udobenmutacija,udoben
 muzej,knjižnicamuzej,knjižnica,popravitimuzej,popraviti
 običajno,naravnoobičajno,naravno,robotobičajno,robot
@@ -416,8 +416,8 @@ načrtovanje,pripravanačrtovanje,priprava,šerifnačrtovanje,šerif
 nadaljevati,napredovatinadaljevati,napredovati,kabinetnadaljevati,kabinet
 nadomestiti,zamenjatinadomestiti,zamenjati,sodiščenadomestiti,sodišče
 naglas,glasnaglas,glas,konjenicanaglas,konjenica
-nagrada,dodateknagrada,dodatek,sekundarennagrada,sekundaren
-nagrada.1,nobelovanagrada,nobelova,cerkevnagrada,cerkev
+nagrada,nobelovanagrada,nobelova,cerkevnagrada,cerkev
+nagrada.1,dodateknagrada,dodatek,sekundarennagrada,sekundaren
 najem,najetinajem,najeti,jezanajem,jeza
 najemodajalec,najemniknajemodajalec,najemnik,spremstvonajemodajalec,spremstvo
 najstnik,najstniškinajstnik,najstniški,krinajstnik,kri
@@ -550,8 +550,8 @@ penis,vaginapenis,vagina,zamenjatipenis,zamenjati
 popolen,idealenpopolen,idealen,tisočpopolen,tisoč
 pero,papirpero,papir,marinecpero,marinec
 perspektiva,pogledperspektiva,pogled,septemberperspektiva,september
-pesem,albumpesem,album,idealenpesem,idealen
-pesem.1,besedilopesem,besedilo,pacientpesem,pacient
+pesem,albumpesem,album,pacientpesem,pacient
+pesem.1,besedilopesem,besedilo,idealenpesem,idealen
 pijan,trezenpijan,trezen,orodjepijan,orodje
 pilot,astronavtpilot,astronavt,cezarpilot,cezar
 pisanje,branjepisanje,branje,dobičekpisanje,dobiček
@@ -654,7 +654,7 @@ priimek,vzdevekpriimek,vzdevek,učitipriimek,učiti
 prijatelj,kolegaprijatelj,kolega,kreditprijatelj,kredit
 prijateljstvo,odnosprijateljstvo,odnos,sobaprijateljstvo,soba
 prijateljski,vljudenprijateljski,vljuden,načrtprijateljski,načrt
-prijeten.1,udobenprijeten,udoben,plezatiprijeten,plezati
+prijeten.1,lepprijeten,lep,krogprijeten,krog
 primaren,sekundarenprimaren,sekundaren,pornografijaprimaren,pornografija
 princ,princesaprinc,princesa,koledarprinc,koledar
 pripraviti,pripravljenpripraviti,pripravljen,verjetnostpripraviti,verjetnost
@@ -797,7 +797,7 @@ masaža,jogamasaža,joga,smodnikmasaža,smodnik
 sporočilo,opozorilosporočilo,opozorilo,revščinasporočilo,revščina
 šport,hobišport,hobi,zarotašport,zarota
 sposobnost,kapacitetasposobnost,kapaciteta,modensposobnost,moden
-sprehod.1,dremežsprehod,dremež,gotovinasprehod,gotovina
+sprehod.1,teksprehod,tek,fizikasprehod,fizika
 sprejeti,zavrnitisprejeti,zavrniti,stolpsprejeti,stolp
 spremljati,spremstvospremljati,spremstvo,grobspremljati,grob
 srčkan,prijazensrčkan,prijazen,držatisrčkan,držati
@@ -815,7 +815,7 @@ sto,tisočsto,tisoč,krastisto,krasti
 strah,grozastrah,groza,ogljikstrah,ogljik
 strast,navdušenjestrast,navdušenje,natakarstrast,natakar
 strategija,načrtstrategija,načrt,vstopitistrategija,vstopiti
-ulica.1,avenijaulica,avenija,operiratiulica,operirati
+ulica.1,kotulica,kot,povečatiulica,povečati
 stroj,robotstroj,robot,financiratistroj,financirati
 strokovnjak,amaterstrokovnjak,amater,potrditevstrokovnjak,potrditev
 zgradba,piramidazgradba,piramida,zaščititizgradba,zaščititi
@@ -867,7 +867,7 @@ ugled,karieraugled,kariera,driskaugled,driska
 uho,okouho,oko,nesmiselnuho,nesmiseln
 tekma,turnirtekma,turnir,nebogljentekma,nebogljen
 uloviti,zgrabitiuloviti,zgrabiti,preprostouloviti,preprosto
-zadnji,končenzadnji,končen,gnezdozadnji,gnezdo
+zadnji,prvizadnji,prvi,gnezdozadnji,gnezdo
 umazan,ogabenumazan,ogaben,statusumazan,status
 umeten,naravenumeten,naraven,tajnikumeten,tajnik
 umor,samomorumor,samomor,impresivnoumor,impresivno
@@ -899,8 +899,8 @@ radodaren,sočutenradodaren,sočuten,invazijaradodaren,invazija
 venera,marsvenera,mars,velikvenera,velik
 vera,upanjevera,upanje,vozilovera,vozilo
 verjeti,zaupativerjeti,zaupati,fantjeverjeti,fantje
-verjetno,verjetnostverjetno,verjetnost,pogledativerjetno,pogledati
-verjetno.1,mordaverjetno,morda,vodenjeverjetno,vodenje
+verjetno,mordaverjetno,morda,pogledativerjetno,pogledati
+verjetno.1,verjetnostverjetno,verjetnost,vodenjeverjetno,vodenje
 prepričljiv,pojasniloprepričljiv,pojasnilo,sijajprepričljiv,sijaj
 veselje,užitekveselje,užitek,prodajalecveselje,prodajalec
 vhod,izhodvhod,izhod,juhavhod,juha
@@ -942,7 +942,7 @@ pisati,bratipisati,brati,izbirapisati,izbira
 za vedno,večenza vedno,večen,ozekza vedno,ozek
 zabava,sprejemzabava,sprejem,kečapzabava,kečap
 zadaj,spredajzadaj,spredaj,amaterzadaj,amater
-zadnji.1,prvizadnji,prvi,kanalzadnji,kanal
+zadnji.1,končenzadnji,končen,kanalzadnji,kanal
 zagotoviti,omogočitizagotoviti,omogočiti,strelazagotoviti,strela
 zajec,lisicazajec,lisica,radiozajec,radio
 zajtrk,večerjazajtrk,večerja,zlozajtrk,zlo
@@ -972,8 +972,8 @@ zdravnik,kirurgzdravnik,kirurg,podmornicazdravnik,podmornica
 zelo,skrajnozelo,skrajno,rinitizelo,riniti
 zemljevid,kompaszemljevid,kompas,incidentzemljevid,incident
 žena,možžena,mož,raketažena,raketa
-ženska,vdovaženska,vdova,razbitiženska,razbiti
-ženska.1,moškiženska,moški,vrhženska,vrh
+ženska,moškiženska,moški,razbitiženska,razbiti
+ženska.1,vdovaženska,vdova,vrhženska,vrh
 zgodnji,pozenzgodnji,pozen,zaslonzgodnji,zaslon
 zgornji,nižjizgornji,nižji,hobizgornji,hobi
 žica,kabelžica,kabel,pravičenžica,pravičen

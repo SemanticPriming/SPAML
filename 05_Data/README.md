@@ -10,3 +10,14 @@ Check out the real data: [here](https://github.com/SemanticPriming/SPAML/release
 - `semanticprimeR_tutorial.Rmd`: A file that gives you a walk through on how to open, process, and merge datasets from this study.
 - `semanticprimeR_tutorial.html`: An HTML version of the previous file.
 - `checksums`: this folder has files with checksums of all the data files in each release.
+
+## Cue columns in the priming summaries (v1.0.3)
+
+Some words are the target of two pairs and appear as `word` and `word.1`. In
+earlier releases the priming summaries and the pair lists
+(`03_Materials/matched_stimuli/*_trial_unique.csv`) could give these labels to
+different cues. The summaries now include `cue_word_related`,
+`cue_word_unrelated`, `word_combo_related` and `word_combo_unrelated`, and the
+pair lists use the same labels as the summaries. No score changed. A wrong cue
+in one Chinese row and two Thai rows of the pair lists is also corrected.
+

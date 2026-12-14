@@ -40,8 +40,8 @@ bitva,válkabitva,sherlockbitva,válka,sherlock
 bohatství,pokladbohatství,děkanbohatství,poklad,děkan
 bohatý,chudýbohatý,místobohatý,chudý,místo
 bojiště,arénabojiště,starýbojiště,aréna,starý
-bojovník,šampionbojovník,rozkazovatbojovník,šampion,rozkazovat
-bojovník.1,vojákbojovník,sekcebojovník,voják,sekce
+bojovník,vojákbojovník,rozkazovatbojovník,voják,rozkazovat
+bojovník.1,šampionbojovník,sekcebojovník,šampion,sekce
 bolest,utrpeníbolest,příbuznýbolest,utrpení,příbuzný
 boston,washingtonboston,najednouboston,washington,najednou
 bota,holínkabota,říditbota,holínka,řídit
@@ -59,8 +59,8 @@ byt,důmbyt,tekutýbyt,dům,tekutý
 báseň,textbáseň,dvdbáseň,text,dvd
 bída,chudobabída,klubbída,chudoba,klub
 břišní,páteřníbřišní,špinavýbřišní,páteřní,špinavý
-cena,hodnotacena,kostelcena,hodnota,kostel
-cena.1,Nobelovacena,královskýcena,Nobelova,královský
+cena,Nobelovacena,kostelcena,Nobelova,kostel
+cena.1,hodnotacena,královskýcena,hodnota,královský
 centimetr,mílecentimetr,naživucentimetr,míle,naživu
 cesta,trasacesta,lasagněcesta,trasa,lasagně
 chladný,teplýchladný,artefaktchladný,teplý,artefakt
@@ -364,8 +364,8 @@ motel,hotelmotel,rážemotel,hotel,ráže
 motor,nádržmotor,utrpenímotor,nádrž,utrpení
 mouka,obilímouka,tichýmouka,obilí,tichý
 moč,krevmoč,riskantnímoč,krev,riskantní
-možnost,šancemožnost,kouřmožnost,šance,kouř
-možnost.1,volbamožnost,motýlmožnost,volba,motýl
+možnost,volbamožnost,kouřmožnost,volba,kouř
+možnost.1,šancemožnost,motýlmožnost,šance,motýl
 mravenec,včelamravenec,oknomravenec,včela,okno
 mrtvola,tělomrtvola,názormrtvola,tělo,názor
 mrtvý,naživumrtvý,vložitmrtvý,naživu,vložit

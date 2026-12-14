@@ -1,0 +1,1612 @@
+{
+  "title": "SemanticPriming/SPAML: Semantic Priming Across Many Languages data and materials",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Buchanan, Erin M.",
+      "affiliation": "Harrisburg University of Science and Technology",
+      "orcid": "0000-0002-9689-4189"
+    },
+    {
+      "name": "Cuccolo, Kelly",
+      "affiliation": "Independent Researcher",
+      "orcid": "0000-0002-0358-7113"
+    },
+    {
+      "name": "Heyman, Tom",
+      "affiliation": "Leiden University",
+      "orcid": "0000-0003-0565-441X"
+    },
+    {
+      "name": "van Berkel, Niels",
+      "affiliation": "Aalborg University",
+      "orcid": "0000-0001-5106-7692"
+    },
+    {
+      "name": "Coles, Nicholas A.",
+      "affiliation": "Stanford University",
+      "orcid": "0000-0001-8583-5610"
+    },
+    {
+      "name": "Iyer, Aishwarya",
+      "affiliation": "Christ University",
+      "orcid": "0000-0002-8277-8830"
+    },
+    {
+      "name": "Peters, Kim",
+      "affiliation": "University of Exeter",
+      "orcid": "0000-0001-8091-8636"
+    },
+    {
+      "name": "van 't Veer, A. E.",
+      "affiliation": "Leiden University",
+      "orcid": "0000-0002-2733-1841"
+    },
+    {
+      "name": "Montefinese, Maria",
+      "affiliation": "University of Padova",
+      "orcid": "0000-0002-7685-1034"
+    },
+    {
+      "name": "Maxwell, Nicholas P.",
+      "affiliation": "Midwestern State University",
+      "orcid": "0000-0003-4517-8323"
+    },
+    {
+      "name": "Taylor, Jack E.",
+      "affiliation": "Goethe University Frankfurt",
+      "orcid": "0000-0003-4765-0118"
+    },
+    {
+      "name": "Valentine, Kathrene D.",
+      "affiliation": "Massachusetts General Hospital",
+      "orcid": "0000-0001-6349-5395"
+    },
+    {
+      "name": "Arriaga, Patrícia",
+      "affiliation": "University Institute of Lisbon",
+      "orcid": "0000-0001-5766-0489"
+    },
+    {
+      "name": "Barzykowski, Krystian",
+      "affiliation": "Jagiellonian University",
+      "orcid": "0000-0003-4016-3966"
+    },
+    {
+      "name": "Boucher, Leanne",
+      "affiliation": "Nova Southeastern University",
+      "orcid": "0000-0001-7587-0869"
+    },
+    {
+      "name": "Collins, W. Matthew",
+      "affiliation": "Nova Southeastern University",
+      "orcid": "0000-0003-4711-5860"
+    },
+    {
+      "name": "Vaidis, David C.",
+      "affiliation": "University of Toulouse",
+      "orcid": "0000-0002-1954-2219"
+    },
+    {
+      "name": "Aczel, Balazs",
+      "affiliation": "ELTE Eötvös Loránd University",
+      "orcid": "0000-0001-9364-4988"
+    },
+    {
+      "name": "Al-Hoorie, Ali H.",
+      "affiliation": "Royal Commission for Jubail and Yanbu",
+      "orcid": "0000-0003-3810-5978"
+    },
+    {
+      "name": "Ambrosini, Ettore",
+      "affiliation": "University of Padova",
+      "orcid": "0000-0002-1439-5491"
+    },
+    {
+      "name": "Besson, Théo",
+      "affiliation": "Paris Cité University",
+      "orcid": "0000-0002-6508-823X"
+    },
+    {
+      "name": "Burin, Debora I.",
+      "affiliation": "University of Buenos Aires",
+      "orcid": "0000-0002-2515-719X"
+    },
+    {
+      "name": "Butt, Muhammad Mussaffa",
+      "affiliation": "Government College University",
+      "orcid": "0000-0001-5271-111X"
+    },
+    {
+      "name": "Clarke, A. J. Benjamin",
+      "affiliation": "Thammasat University",
+      "orcid": "0000-0001-9135-1946"
+    },
+    {
+      "name": "Daryani, Yalda",
+      "affiliation": "University of Tehran",
+      "orcid": "0000-0002-6463-9845"
+    },
+    {
+      "name": "El-Dakhs, Dina Abdel Salam",
+      "affiliation": "Prince Sultan University",
+      "orcid": "0000-0003-2943-987X"
+    },
+    {
+      "name": "Elsherif, Mahmoud M.",
+      "affiliation": "University of Birmingham",
+      "orcid": "0000-0002-0540-3998"
+    },
+    {
+      "name": "Fernández-López, Maria",
+      "affiliation": "University of València",
+      "orcid": "0000-0001-7419-7369"
+    },
+    {
+      "name": "Ferreira, Paulo Roberto Santos",
+      "affiliation": "Federal University of Uberlândia",
+      "orcid": "0000-0001-6794-7192"
+    },
+    {
+      "name": "Freitag, Raquel Meister Ko",
+      "affiliation": "Federal University of Sergipe",
+      "orcid": "0000-0002-4972-4320"
+    },
+    {
+      "name": "Gattei, Carolina A",
+      "affiliation": "Torcuato Di Tella University",
+      "orcid": "0000-0002-7490-3363"
+    },
+    {
+      "name": "Godbersen, Hendrik",
+      "affiliation": "FOM University of Applied Sciences",
+      "orcid": "0000-0002-6128-8816"
+    },
+    {
+      "name": "Grim II, Philip A.",
+      "affiliation": "Harrisburg University of Science and Technology",
+      "orcid": "0000-0002-0543-7979"
+    },
+    {
+      "name": "Halama, Peter",
+      "affiliation": "Slovak Academy of Sciences",
+      "orcid": "0000-0002-6938-4845"
+    },
+    {
+      "name": "Havan, Patrik",
+      "affiliation": "Slovak Academy of Sciences",
+      "orcid": "0000-0003-3725-7718"
+    },
+    {
+      "name": "Irrazabal, Natalia C.",
+      "affiliation": "University of Palermo",
+      "orcid": "0000-0002-4940-516X"
+    },
+    {
+      "name": "Isloi, Chris",
+      "affiliation": "Unaffiliated Researcher",
+      "orcid": "0000-0001-5295-287X"
+    },
+    {
+      "name": "Iversen, Rebecca Kvisler",
+      "affiliation": "University of Oslo",
+      "orcid": "0000-0002-3326-5609"
+    },
+    {
+      "name": "Julliard, Yoann",
+      "affiliation": "University of Grenoble Alpes",
+      "orcid": "0000-0002-5428-6994"
+    },
+    {
+      "name": "Karaaslan, Aslan",
+      "affiliation": "Izmir Katip Celebi University",
+      "orcid": "0000-0003-3325-4122"
+    },
+    {
+      "name": "Kohút, Michal",
+      "affiliation": "University of Trnava",
+      "orcid": "0000-0002-4544-1331"
+    },
+    {
+      "name": "Kohútová, Veronika",
+      "affiliation": "University of Trnava",
+      "orcid": "0000-0002-9888-4275"
+    },
+    {
+      "name": "Kos, Julija",
+      "affiliation": "University of Ljubljana"
+    },
+    {
+      "name": "Kosachenko, Alexandra I.",
+      "affiliation": "Ural Federal University",
+      "orcid": "0000-0001-8896-3837"
+    },
+    {
+      "name": "Lima, Tiago Jessé Souza de",
+      "affiliation": "University of Brasília",
+      "orcid": "0000-0001-8840-4285"
+    },
+    {
+      "name": "Mak, Matthew HC",
+      "affiliation": "University of Warwick",
+      "orcid": "0000-0001-7237-4931"
+    },
+    {
+      "name": "Manouilidou, Christina",
+      "affiliation": "University of Ljubljana",
+      "orcid": "0000-0002-9523-6491"
+    },
+    {
+      "name": "Marciaga, Leonardo A.",
+      "affiliation": "Illinois Institute of Technology",
+      "orcid": "0009-0000-0189-9263"
+    },
+    {
+      "name": "Melinna, Xiaolin Melinna",
+      "affiliation": "The Hong Kong Polytechnic University",
+      "orcid": "0000-0002-5741-658X"
+    },
+    {
+      "name": "Miranda, Jacob Francisco",
+      "affiliation": "California State University - East Bay",
+      "orcid": "0000-0003-2553-1273"
+    },
+    {
+      "name": "Morvinski, Coby",
+      "affiliation": "Ben-Gurion University of the Negev",
+      "orcid": "0000-0001-8081-7085"
+    },
+    {
+      "name": "Muppoor, Aishwarya",
+      "affiliation": "Nova Southeastern University"
+    },
+    {
+      "name": "Müjdeci, F. Elif",
+      "affiliation": "Bilkent University"
+    },
+    {
+      "name": "Nielsen, Yngwie Asbjørn",
+      "affiliation": "Aarhus University",
+      "orcid": "0000-0002-5356-354X"
+    },
+    {
+      "name": "Oliveros, Juan Carlos",
+      "affiliation": "Catholic University of Maule",
+      "orcid": "0000-0001-9438-3900"
+    },
+    {
+      "name": "Onič, Jaš",
+      "affiliation": "University of Ljubljana"
+    },
+    {
+      "name": "Papadatou-Pastou, Marietta",
+      "affiliation": "National and Kapodistrian University of Athens",
+      "orcid": "0000-0002-2834-4003"
+    },
+    {
+      "name": "Patel, Ishani",
+      "affiliation": "Nova Southeastern University"
+    },
+    {
+      "name": "Pavlović, Zoran",
+      "affiliation": "University of Belgrade",
+      "orcid": "0000-0002-9231-5100"
+    },
+    {
+      "name": "Pažon, Blaž",
+      "affiliation": "University of Ljubljana"
+    },
+    {
+      "name": "Pfuhl, Gerit",
+      "affiliation": "UiT The Arctic University of Norway",
+      "orcid": "0000-0002-3271-6447"
+    },
+    {
+      "name": "Pronizius, Ekaterina",
+      "affiliation": "University of Vienna",
+      "orcid": "0000-0003-1446-196X"
+    },
+    {
+      "name": "Roettger, Timo B.",
+      "affiliation": "University of Oslo",
+      "orcid": "0000-0003-1400-2739"
+    },
+    {
+      "name": "Ronderos, Camilo R.",
+      "affiliation": "University of Oslo",
+      "orcid": "0000-0002-7779-406X"
+    },
+    {
+      "name": "Ruiz-Fernandez, Susana",
+      "affiliation": "Brandenburg University of Technology Cottbus-Senftenberg",
+      "orcid": "0000-0002-1709-1506"
+    },
+    {
+      "name": "Senderecka, Magdalena",
+      "affiliation": "Jagiellonian University",
+      "orcid": "0000-0002-2098-5180"
+    },
+    {
+      "name": "Solak, Çağlar",
+      "affiliation": "Manisa Celal Bayar University",
+      "orcid": "0000-0002-0421-8627"
+    },
+    {
+      "name": "Stückler, Anna",
+      "affiliation": "Aarhus University",
+      "orcid": "0000-0003-4348-7800"
+    },
+    {
+      "name": "Szekely-Copîndean, Raluca D.",
+      "affiliation": "Romanian Academy",
+      "orcid": "0000-0001-9076-5573"
+    },
+    {
+      "name": "Taboh, Analí R.",
+      "affiliation": "University of Buenos Aires",
+      "orcid": "0000-0001-6266-5348"
+    },
+    {
+      "name": "Thériault, Rémi",
+      "affiliation": "University of Quebec in Montreal",
+      "orcid": "0000-0003-4315-6788"
+    },
+    {
+      "name": "Tran, Ulrich S.",
+      "affiliation": "University of Vienna",
+      "orcid": "0000-0002-6589-3167"
+    },
+    {
+      "name": "Trecca, Fabio",
+      "affiliation": "Aarhus University",
+      "orcid": "0000-0002-5900-7616"
+    },
+    {
+      "name": "Ulloa, José Luis",
+      "affiliation": "University of Talca",
+      "orcid": "0000-0001-7220-4350"
+    },
+    {
+      "name": "Varga, Marton A.",
+      "affiliation": "ELTE Eötvös Loránd University",
+      "orcid": "0000-0002-8828-3070"
+    },
+    {
+      "name": "Verheyen, Steven",
+      "affiliation": "Erasmus University Rotterdam",
+      "orcid": "0000-0002-6778-6744"
+    },
+    {
+      "name": "Vesić Pavlović, Tijana",
+      "affiliation": "University of Belgrade",
+      "orcid": "0000-0001-5786-975X"
+    },
+    {
+      "name": "Viviani, Giada",
+      "affiliation": "University of Padua",
+      "orcid": "0000-0002-3311-5563"
+    },
+    {
+      "name": "Wang, Nan",
+      "affiliation": "The Chinese University of Hong Kong"
+    },
+    {
+      "name": "Zivna, Kristyna",
+      "affiliation": "Palacký University Olomouc",
+      "orcid": "0000-0001-5939-6474"
+    },
+    {
+      "name": "Yun, Chen Chu",
+      "affiliation": "Nanjing Normal University"
+    },
+    {
+      "name": "Clark, Oliver James",
+      "affiliation": "Manchester Metropolitan University",
+      "orcid": "0000-0002-1294-7360"
+    },
+    {
+      "name": "Acar, Oguz A.",
+      "affiliation": "King's College London",
+      "orcid": "0000-0003-1993-0921"
+    },
+    {
+      "name": "Adamkovič, Matúš",
+      "affiliation": "Slovak Academy of Sciences",
+      "orcid": "0000-0002-9648-9108"
+    },
+    {
+      "name": "Agnoletti, Giulia",
+      "affiliation": "Universidad Favaloro"
+    },
+    {
+      "name": "Akil, Atakan M.",
+      "affiliation": "ELTE Eötvös Loránd University",
+      "orcid": "0000-0002-6525-3282"
+    },
+    {
+      "name": "Alsuhaibani, Zainab",
+      "affiliation": "Imam Mohammad Ibn Saud Islamic University",
+      "orcid": "0000-0002-2154-9460"
+    },
+    {
+      "name": "Amenta, Simona",
+      "affiliation": "University of Milano-Bicocca",
+      "orcid": "0000-0003-0391-6164"
+    },
+    {
+      "name": "Ananyeva, Olga A.",
+      "affiliation": "National Research University Higher School of Economics",
+      "orcid": "0000-0002-8696-6935"
+    },
+    {
+      "name": "Andreychik, Michael",
+      "affiliation": "Fairfield University",
+      "orcid": "0000-0002-8542-5504"
+    },
+    {
+      "name": "Angele, Bernhard",
+      "affiliation": "Bournemouth University",
+      "orcid": "0000-0001-8989-8555"
+    },
+    {
+      "name": "Arias Quiñones, Danna Catalina",
+      "affiliation": "Franklin and Marshall College"
+    },
+    {
+      "name": "Arinze, Nwadiogo Chisom",
+      "affiliation": "Alex Ekwueme Federal University",
+      "orcid": "0000-0002-2531-6250"
+    },
+    {
+      "name": "Askelund, Adrian Dahl",
+      "affiliation": "Lovisenberg Diaconal Hospital",
+      "orcid": "0000-0003-2669-5472"
+    },
+    {
+      "name": "Baker, Bradley J.",
+      "affiliation": "Temple University",
+      "orcid": "0000-0002-1697-4198"
+    },
+    {
+      "name": "Baskin, Ernest",
+      "affiliation": "Saint Joseph's University",
+      "orcid": "0000-0001-9484-2839"
+    },
+    {
+      "name": "Batalha, Luisa",
+      "affiliation": "Australian Catholic University",
+      "orcid": "0000-0001-8052-4039"
+    },
+    {
+      "name": "Batres, Carlota",
+      "affiliation": "Franklin and Marshall College",
+      "orcid": "0000-0002-3833-7667"
+    },
+    {
+      "name": "Beato, Maria Soledad",
+      "affiliation": "University of Salamanca",
+      "orcid": "0000-0001-6735-8398"
+    },
+    {
+      "name": "Becker, Manuel",
+      "affiliation": "University of Marburg",
+      "orcid": "0009-0009-9528-8580"
+    },
+    {
+      "name": "Becker, Maja",
+      "affiliation": "University of Toulouse",
+      "orcid": "0000-0003-1187-1699"
+    },
+    {
+      "name": "Behnke, Maciej",
+      "affiliation": "Adam Mickiewicz University",
+      "orcid": "0000-0002-2455-4556"
+    },
+    {
+      "name": "Blaison, Christophe",
+      "affiliation": "Paris Cité University",
+      "orcid": "0000-0003-1290-6611"
+    },
+    {
+      "name": "Borghi, Anna M.",
+      "affiliation": "Sapienza University of Rome",
+      "orcid": "0000-0001-9455-8408"
+    },
+    {
+      "name": "Brandstätter, Eduard",
+      "affiliation": "Johannes Kepler University Linz",
+      "orcid": "0000-0002-1117-5274"
+    },
+    {
+      "name": "Buczny, Jacek",
+      "affiliation": "Vrije Universiteit Amsterdam",
+      "orcid": "0000-0002-4932-196X"
+    },
+    {
+      "name": "Budak, Nesrin",
+      "affiliation": "Middle East Technical University",
+      "orcid": "0000-0002-2448-528X"
+    },
+    {
+      "name": "Cabana, Álvaro",
+      "affiliation": "University of the Republic",
+      "orcid": "0000-0002-8637-290X"
+    },
+    {
+      "name": "Cai, Zhenguang G.",
+      "affiliation": "The Chinese University of Hong Kong",
+      "orcid": "0000-0002-4097-6038"
+    },
+    {
+      "name": "Canessa, Enrique C.",
+      "affiliation": "University of Adolfo Ibáñez",
+      "orcid": "0000-0002-4931-5025"
+    },
+    {
+      "name": "Cavdan, Müge",
+      "affiliation": "Justus Liebig University Giessen",
+      "orcid": "0000-0003-3575-3849"
+    },
+    {
+      "name": "Cecchetti, Luca",
+      "affiliation": "IMT School for Advanced Studies",
+      "orcid": "0000-0001-5184-6477"
+    },
+    {
+      "name": "Chaigneau, Sergio E.",
+      "affiliation": "University of Adolfo Ibáñez",
+      "orcid": "0000-0001-8642-6325"
+    },
+    {
+      "name": "Chang, Feria X. W.",
+      "affiliation": "National University of Singapore"
+    },
+    {
+      "name": "Chartier, Christopher R.",
+      "affiliation": "Ashland University",
+      "orcid": "0000-0002-4568-4827"
+    },
+    {
+      "name": "Chen, Sau-Chin",
+      "affiliation": "Tzu-Chi University",
+      "orcid": "0000-0001-6092-6049"
+    },
+    {
+      "name": "Cherniaeva, Elena",
+      "affiliation": "National Research University Higher School of Economics"
+    },
+    {
+      "name": "Christiansen, Morten H.",
+      "affiliation": "Aarhus University",
+      "orcid": "0000-0002-3850-0655"
+    },
+    {
+      "name": "Chuan-Peng, Hu",
+      "affiliation": "Nanjing Normal University",
+      "orcid": "0000-0002-7503-5131"
+    },
+    {
+      "name": "Chwiłkowska, Patrycja",
+      "affiliation": "Adam Mickiewicz University",
+      "orcid": "0000-0002-5385-1939"
+    },
+    {
+      "name": "Comesaña, Montserrat",
+      "affiliation": "University of Minho",
+      "orcid": "0000-0003-2547-7684"
+    },
+    {
+      "name": "Cong, Chin Wen",
+      "affiliation": "Wawasan Open University",
+      "orcid": "0000-0003-4592-0727"
+    },
+    {
+      "name": "Cowan, Casey",
+      "affiliation": "University of Galway",
+      "orcid": "0009-0001-4058-7761"
+    },
+    {
+      "name": "Dandeneau, Stéphane Daniel",
+      "affiliation": "Memorial University of Newfoundland",
+      "orcid": "0000-0003-3466-8079"
+    },
+    {
+      "name": "David, Oana A.",
+      "affiliation": "Babeș-Bolyai University",
+      "orcid": "0000-0001-8706-1778"
+    },
+    {
+      "name": "Davis, William E.",
+      "affiliation": "Wittenberg University",
+      "orcid": "0000-0002-8119-821X"
+    },
+    {
+      "name": "Demirag Burak, Elif Gizem",
+      "affiliation": "University of Oklahoma",
+      "orcid": "0000-0001-9974-8956"
+    },
+    {
+      "name": "Dixson, Barnaby James Wyld",
+      "affiliation": "University of the Sunshine Coast",
+      "orcid": "0000-0003-0911-1244"
+    },
+    {
+      "name": "Du, Hongfei",
+      "affiliation": "Beijing Normal University at Zhuhai",
+      "orcid": "0000-0002-9605-8463"
+    },
+    {
+      "name": "Duclos, Rod",
+      "affiliation": "Western University",
+      "orcid": "0000-0002-5947-8768"
+    },
+    {
+      "name": "Duyck, Wouter",
+      "affiliation": "Ghent University",
+      "orcid": "0000-0003-2114-6212"
+    },
+    {
+      "name": "Efimova, Liudmila A.",
+      "affiliation": "National Research University Higher School of Economics",
+      "orcid": "0000-0002-2431-1220"
+    },
+    {
+      "name": "Egan, Ciara",
+      "affiliation": "University of Galway",
+      "orcid": "0000-0002-2945-3279"
+    },
+    {
+      "name": "Era, Vanessa",
+      "affiliation": "Sapienza University of Rome",
+      "orcid": "0000-0002-5288-1378"
+    },
+    {
+      "name": "Evans, Thomas R",
+      "affiliation": "University of Greenwich",
+      "orcid": "0000-0002-6670-0718"
+    },
+    {
+      "name": "Exner, Anna",
+      "affiliation": "Ruhr University Bochum",
+      "orcid": "0000-0002-0741-9045"
+    },
+    {
+      "name": "Feldman, Gilad",
+      "affiliation": "University of Hong Kong",
+      "orcid": "0000-0003-2812-6599"
+    },
+    {
+      "name": "Fellnhofer, Katharina",
+      "affiliation": "ETH Zürich",
+      "orcid": "0000-0002-8421-1547"
+    },
+    {
+      "name": "Fini, Chiara",
+      "affiliation": "Sapienza University of Rome",
+      "orcid": "0000-0002-9939-4745"
+    },
+    {
+      "name": "Fisher, Sarah E.",
+      "affiliation": "Ashland University",
+      "orcid": "0009-0006-4754-2132"
+    },
+    {
+      "name": "Flowe, Heather D.",
+      "affiliation": "University of Birmingham",
+      "orcid": "0000-0001-5343-5313"
+    },
+    {
+      "name": "Garrido-Vásquez, Patricia",
+      "affiliation": "University of Concepción",
+      "orcid": "0000-0002-9561-8983"
+    },
+    {
+      "name": "Gatti, Daniele",
+      "affiliation": "University of Pavia",
+      "orcid": "0000-0002-4109-2752"
+    },
+    {
+      "name": "Geller, Jason",
+      "affiliation": "Boston College",
+      "orcid": "0000-0002-7459-4505"
+    },
+    {
+      "name": "Giannouli, Vaitsa",
+      "affiliation": "Hellenic Open University",
+      "orcid": "0000-0003-2176-8986"
+    },
+    {
+      "name": "Gorokhova, Anna Sergeevna",
+      "affiliation": "National Research University Higher School of Economics",
+      "orcid": "0000-0002-0318-5755"
+    },
+    {
+      "name": "Griener, Lindsay M.",
+      "affiliation": "University of Alberta",
+      "orcid": "0000-0002-2975-3765"
+    },
+    {
+      "name": "Grigoryev, Dmitry",
+      "affiliation": "National Research University Higher School of Economics",
+      "orcid": "0000-0003-4511-7942"
+    },
+    {
+      "name": "Grossmann, Igor",
+      "affiliation": "University of Waterloo",
+      "orcid": "0000-0003-2681-3600"
+    },
+    {
+      "name": "Ghasemi, Hesam",
+      "affiliation": "ESSEC Business School",
+      "orcid": "0009-0000-1447-2816"
+    },
+    {
+      "name": "Handjaras, Giacomo",
+      "affiliation": "IMT School for Advanced Studies",
+      "orcid": "0000-0001-5677-8434"
+    },
+    {
+      "name": "Hauspie, Cathy",
+      "affiliation": "Ghent University",
+      "orcid": "0000-0001-5261-1098"
+    },
+    {
+      "name": "He, Zhiran",
+      "affiliation": "Henan University",
+      "orcid": "0009-0008-3081-3877"
+    },
+    {
+      "name": "Heilman, Renata M.",
+      "affiliation": "Babeș-Bolyai University",
+      "orcid": "0000-0003-1405-3210"
+    },
+    {
+      "name": "Heydari, Amirmahdi",
+      "affiliation": "University of Tehran"
+    },
+    {
+      "name": "Hine, Alanna M.",
+      "affiliation": "University of Galway",
+      "orcid": "0009-0007-9376-3507"
+    },
+    {
+      "name": "Hoyer, Karlijn",
+      "affiliation": "University of Amsterdam",
+      "orcid": "0000-0003-4029-9847"
+    },
+    {
+      "name": "Hryniszak, Weronika",
+      "affiliation": "Jagiellonian University",
+      "orcid": "0000-0002-4608-0873"
+    },
+    {
+      "name": "Hsiao, Janet Hui-wen",
+      "affiliation": "Hong Kong University of Science and Technology",
+      "orcid": "0000-0003-2271-8710"
+    },
+    {
+      "name": "Huang, Guanxiong",
+      "affiliation": "City University of Hong Kong",
+      "orcid": "0000-0002-8588-1454"
+    },
+    {
+      "name": "Ihaya, Keiko",
+      "affiliation": "Fukuoka Institute of Technology",
+      "orcid": "0000-0002-7180-8299"
+    },
+    {
+      "name": "Ilczuk, Ewa",
+      "affiliation": "Jagiellonian University",
+      "orcid": "0000-0001-9103-4000"
+    },
+    {
+      "name": "Ishii, Tatsunori",
+      "affiliation": "Japan Women's University",
+      "orcid": "0000-0002-8444-4455"
+    },
+    {
+      "name": "Dumbravă, Andrei",
+      "affiliation": "George I.M. Georgescu Institute of Cardiovascular Diseases",
+      "orcid": "0000-0002-7981-8707"
+    },
+    {
+      "name": "Jankowiak, Katarzyna",
+      "affiliation": "Adam Mickiewicz University",
+      "orcid": "0000-0003-1200-9347"
+    },
+    {
+      "name": "Jiang, Xiaoming",
+      "affiliation": "Shanghai International Studies University",
+      "orcid": "0000-0002-5171-9774"
+    },
+    {
+      "name": "Johnson, David C",
+      "affiliation": "City University of New York",
+      "orcid": "0000-0003-4068-6521"
+    },
+    {
+      "name": "Jończyk, Rafał",
+      "affiliation": "Adam Mickiewicz University",
+      "orcid": "0000-0002-2268-3792"
+    },
+    {
+      "name": "Järvikivi, Juhani",
+      "affiliation": "University of Alberta",
+      "orcid": "0000-0002-3941-2905"
+    },
+    {
+      "name": "Kaczer, Laura",
+      "affiliation": "University of Buenos Aires"
+    },
+    {
+      "name": "Kamermans, Kevin Leander",
+      "affiliation": "Independent Researcher",
+      "orcid": "0000-0001-8638-2676"
+    },
+    {
+      "name": "Karl, Johannes A.",
+      "affiliation": "Dublin City University",
+      "orcid": "0000-0001-5166-0728"
+    },
+    {
+      "name": "Karner, Alexander",
+      "affiliation": "University of Vienna",
+      "orcid": "0000-0001-5000-3195"
+    },
+    {
+      "name": "Kačmár, Pavol",
+      "affiliation": "Pavol Jozef Šafárik University",
+      "orcid": "0000-0003-0076-1945"
+    },
+    {
+      "name": "Keech, Jacob J",
+      "affiliation": "Griffith University",
+      "orcid": "0000-0003-2504-9778"
+    },
+    {
+      "name": "Kim, M. Justin",
+      "affiliation": "Sungkyunkwan University",
+      "orcid": "0000-0002-5886-8545"
+    },
+    {
+      "name": "Korbmacher, Max",
+      "affiliation": "Western Norway University of Applied Sciences",
+      "orcid": "0000-0002-8113-2560"
+    },
+    {
+      "name": "Kostorz, Kathrin",
+      "affiliation": "University of Vienna",
+      "orcid": "0000-0002-2284-9588"
+    },
+    {
+      "name": "Kowal, Marta",
+      "affiliation": "University of Wrocław",
+      "orcid": "0000-0001-9050-1471"
+    },
+    {
+      "name": "Kratochvil, Tomas",
+      "affiliation": "Masaryk University",
+      "orcid": "0000-0003-1739-7756"
+    },
+    {
+      "name": "Kunisato, Yoshihiko",
+      "affiliation": "Senshu University",
+      "orcid": "0000-0002-5830-7182"
+    },
+    {
+      "name": "Kuzminska, Anna O.",
+      "affiliation": "University of Warsaw",
+      "orcid": "0000-0002-6060-4549"
+    },
+    {
+      "name": "Körtvélyessy, Lívia",
+      "affiliation": "Pavol Jozef Šafárik University",
+      "orcid": "0000-0001-5292-2355"
+    },
+    {
+      "name": "Köse, Fatma Ebru",
+      "affiliation": "Aydın Adnan Menderes University",
+      "orcid": "0000-0002-5148-862X"
+    },
+    {
+      "name": "Köster, Massimo",
+      "affiliation": "University of Marburg",
+      "orcid": "0000-0001-5118-5963"
+    },
+    {
+      "name": "Kękuś, Magdalena",
+      "affiliation": "SWPS University",
+      "orcid": "0000-0001-5553-4665"
+    },
+    {
+      "name": "Labusch, Melanie",
+      "affiliation": "University of València",
+      "orcid": "0000-0002-5556-4685"
+    },
+    {
+      "name": "Lamm, Claus",
+      "affiliation": "University of Vienna",
+      "orcid": "0000-0002-5422-0653"
+    },
+    {
+      "name": "Lau, Chaak Ming",
+      "affiliation": "The Education University of Hong Kong",
+      "orcid": "0000-0003-2112-4187"
+    },
+    {
+      "name": "Laurino, Julieta",
+      "affiliation": "University of Buenos Aires",
+      "orcid": "0000-0001-9132-2854"
+    },
+    {
+      "name": "Law, Wilbert",
+      "affiliation": "The Education University of Hong Kong",
+      "orcid": "0000-0001-9316-0799"
+    },
+    {
+      "name": "Lettieri, Giada",
+      "affiliation": "IMT School for Advanced Studies",
+      "orcid": "0000-0001-8027-9053"
+    },
+    {
+      "name": "Levitan, Carmel A",
+      "affiliation": "Occidental College",
+      "orcid": "0000-0001-5403-444X"
+    },
+    {
+      "name": "Lu, Jackson G.",
+      "affiliation": "Massachusetts Institute of Technology",
+      "orcid": "0000-0002-0144-9171"
+    },
+    {
+      "name": "MacPherson, Sarah E",
+      "affiliation": "University of Edinburgh",
+      "orcid": "0000-0001-8676-6514"
+    },
+    {
+      "name": "Malinakova, Klara",
+      "affiliation": "Palacký University Olomouc",
+      "orcid": "0000-0001-6939-1204"
+    },
+    {
+      "name": "Manriquez-Robles, Diego",
+      "affiliation": "Catholic University of Temuco",
+      "orcid": "0000-0002-6394-7854"
+    },
+    {
+      "name": "Marchant, Nicolás",
+      "affiliation": "University of Adolfo Ibáñez",
+      "orcid": "0000-0001-7891-1005"
+    },
+    {
+      "name": "Marelli, Marco",
+      "affiliation": "University of Milano-Bicocca",
+      "orcid": "0000-0001-5831-5441"
+    },
+    {
+      "name": "Martínez, Martín",
+      "affiliation": "University of Navarra",
+      "orcid": "0000-0002-3053-7920"
+    },
+    {
+      "name": "Matthews, Molly F.",
+      "affiliation": "University of Waterloo",
+      "orcid": "0009-0003-3081-8954"
+    },
+    {
+      "name": "Mattiassi, Alan D.A.",
+      "affiliation": "University of Florence",
+      "orcid": "0000-0002-9996-0700"
+    },
+    {
+      "name": "Mattoli-Sánchez, Josefina",
+      "affiliation": "Diego Portales University",
+      "orcid": "0009-0008-8396-7650"
+    },
+    {
+      "name": "Mazzuca, Claudia",
+      "affiliation": "Sapienza University of Rome",
+      "orcid": "0000-0002-1568-2425"
+    },
+    {
+      "name": "McGovern, David P.",
+      "affiliation": "Dublin City University",
+      "orcid": "0000-0002-5748-2827"
+    },
+    {
+      "name": "Meier, Zdenek",
+      "affiliation": "Palacký University Olomouc",
+      "orcid": "0000-0001-9810-6230"
+    },
+    {
+      "name": "Melinscak, Filip",
+      "affiliation": "University of Vienna",
+      "orcid": "0000-0001-8767-358X"
+    },
+    {
+      "name": "Misiak, Michal",
+      "affiliation": "University of Wrocław",
+      "orcid": "0000-0002-6892-3325"
+    },
+    {
+      "name": "Monteiro, Luis Carlos Pereira",
+      "affiliation": "Federal University of Pará",
+      "orcid": "0000-0002-0416-5182"
+    },
+    {
+      "name": "Moreau, David",
+      "affiliation": "University of Auckland",
+      "orcid": "0000-0002-1957-1941"
+    },
+    {
+      "name": "Moreno, Sebastian",
+      "affiliation": "University of Adolfo Ibáñez",
+      "orcid": "0000-0001-5422-0656"
+    },
+    {
+      "name": "Mulgrew, Kate E",
+      "affiliation": "University of the Sunshine Coast",
+      "orcid": "0000-0002-0678-2643"
+    },
+    {
+      "name": "Muller, Dominique",
+      "affiliation": "University of Grenoble Alpes",
+      "orcid": "0000-0001-9544-5317"
+    },
+    {
+      "name": "Nagy, Tamás",
+      "affiliation": "ELTE Eötvös Loránd University",
+      "orcid": "0000-0001-5244-0356"
+    },
+    {
+      "name": "Naranowicz, Marcin",
+      "affiliation": "Adam Mickiewicz University",
+      "orcid": "0000-0002-3282-2442"
+    },
+    {
+      "name": "Ndukaihe, Izuchukwu L. G.",
+      "affiliation": "Alex Ekwueme Federal University",
+      "orcid": "0000-0003-3714-6946"
+    },
+    {
+      "name": "Neta, Maital",
+      "affiliation": "University of Nebraska-Lincoln",
+      "orcid": "0000-0001-8586-0963"
+    },
+    {
+      "name": "Novak, Lukas",
+      "affiliation": "Palacký University Olomouc",
+      "orcid": "0000-0002-7582-2098"
+    },
+    {
+      "name": "Ogbonnaya, Chisom Esther",
+      "affiliation": "Alex Ekwueme Federal University",
+      "orcid": "0000-0001-6392-0865"
+    },
+    {
+      "name": "Paek, Jessica Jee Won",
+      "affiliation": "Indiana University",
+      "orcid": "0000-0002-5083-4308"
+    },
+    {
+      "name": "Paltoglou, Aspasia Eleni",
+      "affiliation": "Manchester Metropolitan University",
+      "orcid": "0000-0003-1888-5137"
+    },
+    {
+      "name": "Parada, Francisco J.",
+      "affiliation": "Diego Portales University",
+      "orcid": "0000-0002-8180-2026"
+    },
+    {
+      "name": "Parker, Adam J",
+      "affiliation": "University College London",
+      "orcid": "0000-0002-1367-2282"
+    },
+    {
+      "name": "Paruzel-Czachura, Mariola",
+      "affiliation": "University of Silesia",
+      "orcid": "0000-0002-8716-9778"
+    },
+    {
+      "name": "Pavlov, Yuri G.",
+      "affiliation": "University of Tuebingen",
+      "orcid": "0000-0002-3896-5145"
+    },
+    {
+      "name": "Paydarfard, Saeed",
+      "affiliation": "Shahid Beheshti University"
+    },
+    {
+      "name": "Pegler, Dominik",
+      "affiliation": "University of Vienna",
+      "orcid": "0009-0001-2345-1117"
+    },
+    {
+      "name": "Peker, Mehmet",
+      "affiliation": "Ege University",
+      "orcid": "0000-0002-9837-892X"
+    },
+    {
+      "name": "Perea, Manuel",
+      "affiliation": "University of València",
+      "orcid": "0000-0002-3291-1365"
+    },
+    {
+      "name": "Pfattheicher, Stefan",
+      "affiliation": "Aarhus University",
+      "orcid": "0000-0002-0161-1570"
+    },
+    {
+      "name": "Protzko, John",
+      "affiliation": "Central Connecticut State University",
+      "orcid": "0000-0001-5710-8635"
+    },
+    {
+      "name": "Prusova, Irina Sergeevna",
+      "affiliation": "National Research University Higher School of Economics",
+      "orcid": "0000-0001-9298-2408"
+    },
+    {
+      "name": "Pypno-Blajda, Katarzyna",
+      "affiliation": "University of Silesia",
+      "orcid": "0000-0002-3024-3535"
+    },
+    {
+      "name": "Qiu, Zhuang",
+      "affiliation": "The Chinese University of Hong Kong",
+      "orcid": "0000-0002-1726-6214"
+    },
+    {
+      "name": "Reips, Ulf-Dietrich",
+      "affiliation": "University of Konstanz",
+      "orcid": "0000-0002-1566-4745"
+    },
+    {
+      "name": "Ribeiro, Gianni",
+      "affiliation": "The University of Queensland",
+      "orcid": "0000-0002-2594-8311"
+    },
+    {
+      "name": "Rinaldi, Luca",
+      "affiliation": "University of Pavia",
+      "orcid": "0000-0003-2017-6102"
+    },
+    {
+      "name": "Roberts, S. Craig",
+      "affiliation": "University of Wrocław",
+      "orcid": "0000-0002-9641-6101"
+    },
+    {
+      "name": "Roembke, Tanja C",
+      "affiliation": "RWTH Aachen University",
+      "orcid": "0000-0003-3932-1488"
+    },
+    {
+      "name": "Romanova, Marina O",
+      "affiliation": "National Research University Higher School of Economics",
+      "orcid": "0000-0002-5240-407X"
+    },
+    {
+      "name": "Ross, Robert M.",
+      "affiliation": "Macquarie University",
+      "orcid": "0000-0001-8711-1675"
+    },
+    {
+      "name": "Röer, Jan Philipp",
+      "affiliation": "Witten/Herdecke University",
+      "orcid": "0000-0001-7774-3433"
+    },
+    {
+      "name": "Rızaoğlu, Filiz",
+      "affiliation": "Pamukkale University",
+      "orcid": "0000-0003-2442-592X"
+    },
+    {
+      "name": "Saari, Toni T.",
+      "affiliation": "University of Helsinki",
+      "orcid": "0000-0001-7721-3336"
+    },
+    {
+      "name": "Sampaolo, Erika",
+      "affiliation": "IMT School for Advanced Studies",
+      "orcid": "0000-0002-4490-9510"
+    },
+    {
+      "name": "Santos, Anabela Caetano",
+      "affiliation": "University Institute of Lisbon",
+      "orcid": "0000-0001-7963-8397"
+    },
+    {
+      "name": "Sarıçiçek, F. Çağlar",
+      "affiliation": "Kadir Has University",
+      "orcid": "0000-0003-4272-4341"
+    },
+    {
+      "name": "Sasaki, Kyoshiro",
+      "affiliation": "Kansai University",
+      "orcid": "0000-0002-5496-3748"
+    },
+    {
+      "name": "Scharnowski, Frank",
+      "affiliation": "University of Vienna",
+      "orcid": "0000-0002-9973-2521"
+    },
+    {
+      "name": "Schmidt, Kathleen",
+      "affiliation": "Ashland University",
+      "orcid": "0000-0002-9946-5953"
+    },
+    {
+      "name": "Sepehri, Amir",
+      "affiliation": "ESSEC Business School",
+      "orcid": "0000-0002-3228-3127"
+    },
+    {
+      "name": "Serçe, Halid O.",
+      "affiliation": "Bahçeşehir University",
+      "orcid": "0000-0001-5129-2048"
+    },
+    {
+      "name": "Sevincer, A. Timur",
+      "affiliation": "Leuphana University Lüneburg",
+      "orcid": "0000-0003-2751-0142"
+    },
+    {
+      "name": "Siew, Cynthia S. Q.",
+      "affiliation": "National University of Singapore",
+      "orcid": "0000-0003-3384-7374"
+    },
+    {
+      "name": "Simonetti, Matilde Ellen",
+      "affiliation": "RWTH Aachen University",
+      "orcid": "0009-0001-6745-9938"
+    },
+    {
+      "name": "Sirota, Miroslav",
+      "affiliation": "University of Essex",
+      "orcid": "0000-0003-2117-9532"
+    },
+    {
+      "name": "Sorokowska, Agnieszka",
+      "affiliation": "University of Wrocław",
+      "orcid": "0000-0003-3999-8851"
+    },
+    {
+      "name": "Sorokowski, Piotr",
+      "affiliation": "University of Wrocław",
+      "orcid": "0000-0001-9225-9965"
+    },
+    {
+      "name": "Stephen, Ian D",
+      "affiliation": "Bournemouth University",
+      "orcid": "0000-0001-9714-8295"
+    },
+    {
+      "name": "Stevens, Laura M.",
+      "affiliation": "University of Birmingham",
+      "orcid": "0000-0002-4968-6854"
+    },
+    {
+      "name": "Stewart, Suzanne L. K.",
+      "affiliation": "University of Chester",
+      "orcid": "0000-0003-2152-0091"
+    },
+    {
+      "name": "Steyrl, David",
+      "affiliation": "University of Vienna",
+      "orcid": "0000-0002-3215-8115"
+    },
+    {
+      "name": "Stieger, Stefan",
+      "affiliation": "Karl Landsteiner University of Health Sciences",
+      "orcid": "0000-0002-7784-6624"
+    },
+    {
+      "name": "Studzinska, Anna",
+      "affiliation": "Icam School of Engineering",
+      "orcid": "0000-0002-7694-4214"
+    },
+    {
+      "name": "Suarez, Mar",
+      "affiliation": "University of Salamanca",
+      "orcid": "0000-0002-2393-2228"
+    },
+    {
+      "name": "Szala, Anna",
+      "affiliation": "Polish Academy of Sciences",
+      "orcid": "0000-0002-9693-9834"
+    },
+    {
+      "name": "Szmalec, Arnaud",
+      "affiliation": "Catholic University of Louvain",
+      "orcid": "0000-0003-3903-3953"
+    },
+    {
+      "name": "Sznycer, Daniel",
+      "affiliation": "Oklahoma State University",
+      "orcid": "0000-0002-6510-3313"
+    },
+    {
+      "name": "Szumowska, Ewa",
+      "affiliation": "Jagiellonian University",
+      "orcid": "0000-0002-4181-6175"
+    },
+    {
+      "name": "Söylemez, Sinem",
+      "affiliation": "Manisa Celal Bayar University",
+      "orcid": "0000-0002-3785-9340"
+    },
+    {
+      "name": "Söylemez, Bahadır",
+      "affiliation": "Pamukkale University",
+      "orcid": "0000-0002-0799-7291"
+    },
+    {
+      "name": "Takashima, Kaito",
+      "affiliation": "Kyushu University",
+      "orcid": "0000-0002-7489-5682"
+    },
+    {
+      "name": "Tamnes, Christian K.",
+      "affiliation": "University of Oslo",
+      "orcid": "0000-0002-9191-6764"
+    },
+    {
+      "name": "Tan, Joel Chong Rong",
+      "affiliation": "National University of Singapore",
+      "orcid": "0009-0000-2869-5914"
+    },
+    {
+      "name": "Tang, Chengxiang",
+      "affiliation": "Beijing Jiaotong University",
+      "orcid": "0000-0002-7375-4896"
+    },
+    {
+      "name": "Tavel, Peter",
+      "affiliation": "Palacký University Olomouc",
+      "orcid": "0000-0001-7072-001X"
+    },
+    {
+      "name": "Tejada, Julian",
+      "affiliation": "Federal University of Sergipe",
+      "orcid": "0000-0003-0275-3578"
+    },
+    {
+      "name": "Thompson, Benjamin C.",
+      "affiliation": "The University of Alabama - Tuscaloosa",
+      "orcid": "0009-0008-0553-3996"
+    },
+    {
+      "name": "Tiernan, Jake G.",
+      "affiliation": "Dublin City University",
+      "orcid": "0009-0003-7125-7970"
+    },
+    {
+      "name": "Torres-Muñoz, Vicente",
+      "affiliation": "University of Talca",
+      "orcid": "0009-0001-7702-1550"
+    },
+    {
+      "name": "Touloumakos, Anna K.",
+      "affiliation": "Panteion University of Social and Political Science",
+      "orcid": "0000-0002-4610-8418"
+    },
+    {
+      "name": "Trémolière, Bastien",
+      "affiliation": "University of Toulouse",
+      "orcid": "0000-0001-7626-2902"
+    },
+    {
+      "name": "Tschense, Monika",
+      "affiliation": "Leuphana University Lüneburg",
+      "orcid": "0000-0002-2434-4516"
+    },
+    {
+      "name": "Türkan, Belgüzar Nilay",
+      "affiliation": "Trier University",
+      "orcid": "0000-0002-3282-9644"
+    },
+    {
+      "name": "Vadillo, Miguel A.",
+      "affiliation": "Autonomous University of Madrid",
+      "orcid": "0000-0001-8421-816X"
+    },
+    {
+      "name": "Vannucci, Caterina",
+      "affiliation": "IMT School for Advanced Studies",
+      "orcid": "0000-0002-9004-5397"
+    },
+    {
+      "name": "Varnum, Michael E. W.",
+      "affiliation": "Arizona State University",
+      "orcid": "0000-0002-2088-6086"
+    },
+    {
+      "name": "Vasilev, Martin R.",
+      "affiliation": "University College London",
+      "orcid": "0000-0003-1944-8828"
+    },
+    {
+      "name": "Vaughn, Leigh Ann",
+      "affiliation": "Ithaca College",
+      "orcid": "0000-0002-2399-7400"
+    },
+    {
+      "name": "Verkampt, Fanny",
+      "affiliation": "Côte d’Azur University",
+      "orcid": "0000-0003-0123-6464"
+    },
+    {
+      "name": "Villar, Liliana M.",
+      "affiliation": "Central Connecticut State University",
+      "orcid": "0009-0000-0991-7550"
+    },
+    {
+      "name": "Wallot, Sebastian",
+      "affiliation": "Leuphana University Lüneburg",
+      "orcid": "0000-0002-3626-3940"
+    },
+    {
+      "name": "Wang, Lijun",
+      "affiliation": "Wuhan University of Technology",
+      "orcid": "0000-0001-8913-1610"
+    },
+    {
+      "name": "Wang, Ke",
+      "affiliation": "University of Virginia",
+      "orcid": "0000-0002-5776-0815"
+    },
+    {
+      "name": "Williams, Glenn Patrick",
+      "affiliation": "Northumbria University",
+      "orcid": "0000-0003-1965-7881"
+    },
+    {
+      "name": "Willinger, David",
+      "affiliation": "Karl Landsteiner University of Health Sciences",
+      "orcid": "0000-0002-3110-2355"
+    },
+    {
+      "name": "Wolfe, Kelly",
+      "affiliation": "University of Edinburgh",
+      "orcid": "0000-0002-4077-6415"
+    },
+    {
+      "name": "Wormley, Alexandra S.",
+      "affiliation": "Arizona State University",
+      "orcid": "0000-0001-9892-6087"
+    },
+    {
+      "name": "Yamada, Yuki",
+      "affiliation": "Kyushu University",
+      "orcid": "0000-0003-1431-568X"
+    },
+    {
+      "name": "Yang, Yunkai",
+      "affiliation": "Henan University",
+      "orcid": "0009-0001-2989-3020"
+    },
+    {
+      "name": "ZHOU, YUWEI",
+      "affiliation": "The Education University of Hong Kong",
+      "orcid": "0009-0009-3728-4733"
+    },
+    {
+      "name": "Zhang, Mengfan",
+      "affiliation": "University of Vienna",
+      "orcid": "0000-0002-8655-5247"
+    },
+    {
+      "name": "Zheng, Wang",
+      "affiliation": "East China Normal University",
+      "orcid": "0000-0002-3339-5606"
+    },
+    {
+      "name": "Zheng, Yueyuan",
+      "affiliation": "Hong Kong University of Science and Technology",
+      "orcid": "0000-0002-0913-9514"
+    },
+    {
+      "name": "Zhou, Chenghao",
+      "affiliation": "New York University",
+      "orcid": "0000-0001-6708-2934"
+    },
+    {
+      "name": "Zidkova, Radka",
+      "affiliation": "Palacký University Olomouc",
+      "orcid": "0000-0003-3144-2437"
+    },
+    {
+      "name": "Zumbrunn, Nina Meret",
+      "affiliation": "Dublin City University",
+      "orcid": "0000-0003-4764-3460"
+    },
+    {
+      "name": "Çoker, Ogeday",
+      "affiliation": "Pamukkale University",
+      "orcid": "0000-0002-7757-4542"
+    },
+    {
+      "name": "Çoksan, Sami",
+      "affiliation": "Western University",
+      "orcid": "0000-0003-2942-1506"
+    },
+    {
+      "name": "Öner, Sezin",
+      "affiliation": "Kadir Has University",
+      "orcid": "0000-0001-8124-3554"
+    },
+    {
+      "name": "Özdoğru, Asil Ali",
+      "affiliation": "Marmara University",
+      "orcid": "0000-0002-4273-9394"
+    },
+    {
+      "name": "Şahin, Seda Merve",
+      "affiliation": "Middle East Technical University",
+      "orcid": "0000-0003-1503-5292"
+    },
+    {
+      "name": "Kasanov, Dauren",
+      "affiliation": "Ural Federal University",
+      "orcid": "0000-0001-9726-2004"
+    },
+    {
+      "name": "Arvanitis, Alexios",
+      "affiliation": "University of Crete",
+      "orcid": "0000-0002-3379-0286"
+    },
+    {
+      "name": "Brick, Cameron",
+      "affiliation": "University of Amsterdam",
+      "orcid": "0000-0002-7174-8193"
+    },
+    {
+      "name": "Colloff, Melissa F.",
+      "affiliation": "University of Birmingham",
+      "orcid": "0000-0001-6401-4872"
+    },
+    {
+      "name": "Gallyamova, Albina",
+      "affiliation": "National Research University Higher School of Economics",
+      "orcid": "0000-0002-8775-7289"
+    },
+    {
+      "name": "Koch, Christopher",
+      "affiliation": "George Fox University",
+      "orcid": "0000-0002-2754-3385"
+    },
+    {
+      "name": "Ropovik, Ivan",
+      "affiliation": "Charles University in Prague",
+      "orcid": "0000-0001-5222-1233"
+    },
+    {
+      "name": "Zhang, Yucheng C.",
+      "affiliation": "University of Southampton",
+      "orcid": "0000-0001-9435-6734"
+    },
+    {
+      "name": "Zhou, Xingxing",
+      "affiliation": "Guangdong Academy of Agricultural Science"
+    },
+    {
+      "name": "Patel, Sneh",
+      "affiliation": "Nova Southeastern University",
+      "orcid": "0000-0003-2579-4524"
+    },
+    {
+      "name": "Suchow, Jordan W.",
+      "affiliation": "Stevens Institute of Technology",
+      "orcid": "0000-0001-9848-4872"
+    },
+    {
+      "name": "Lewis, Savannah C.",
+      "affiliation": "The University of Alabama - Tuscaloosa",
+      "orcid": "0000-0002-9948-1195"
+    }
+  ]
+}

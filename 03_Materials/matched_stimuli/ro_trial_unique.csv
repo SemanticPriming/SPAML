@@ -139,8 +139,8 @@ cauză,motivcauză,orfelinatcauză,motiv,orfelinat
 ceapă,usturoiceapă,nobilceapă,usturoi,nobil
 ceaţă,norceaţă,persoanăceaţă,nor,persoană
 centimetru,milăcentimetru,viucentimetru,milă,viu
-cere,întrebarecere,chimiecere,întrebare,chimie
-cere.1,poruncicere,senzaţionalcere,porunci,senzaţional
+cere,poruncicere,chimiecere,porunci,chimie
+cere.1,întrebarecere,senzaţionalcere,întrebare,senzaţional
 cerebral,creiercerebral,mierecerebral,creier,miere
 ceremonie,ritualceremonie,baschetceremonie,ritual,baschet
 ceresc,cerceresc,proprietateceresc,cer,proprietate
@@ -231,8 +231,8 @@ căpitan,comandantcăpitan,faringecăpitan,comandant,faringe
 căpșună,bananăcăpșună,septembriecăpșună,banană,septembrie
 căsnicie,divorțcăsnicie,alegecăsnicie,divorț,alege
 căsătorit,singurcăsătorit,textcăsătorit,singur,text
-da,în regulăda,examinada,în regulă,examina
-da.1,oferida,terminalda,oferi,terminal
+da,oferida,examinada,oferi,examina
+da.1,în regulăda,terminalda,în regulă,terminal
 dans,dansatordans,imaginațiedans,dansator,imaginație
 datorie,responsabilitatedatorie,unghiedatorie,responsabilitate,unghie
 de obicei,în mod normalde obicei,robotde obicei,în mod normal,robot
@@ -686,8 +686,8 @@ produce,faceproduce,al treileaproduce,face,al treilea
 producție,fabricăproducție,tăticproducție,fabrică,tătic
 produs,marcăprodus,sâmbătăprodus,marcă,sâmbătă
 profesionist,amatorprofesionist,confirmareprofesionist,amator,confirmare
-profesor,decanprofesor,păturăprofesor,decan,pătură
-profesor.1,studentprofesor,picăturăprofesor,student,picătură
+profesor,decanprofesor,picăturăprofesor,decan,picătură
+profesor.1,studentprofesor,păturăprofesor,student,pătură
 program,proiectprogram,aranjaprogram,proiect,aranja
 proiectil,rachetăproiectil,gașcăproiectil,rachetă,gașcă
 promisiune,garanțiepromisiune,originalpromisiune,garanție,original
