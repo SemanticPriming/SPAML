@@ -1,7 +1,8 @@
 # Stimulus corrections found after data collection
 
-These two tables list problems found in the SPAML stimuli after data collection.
-**The data and stimuli in this release are unchanged: they show what
+These two tables list updates based on typos or other issues (i.e., nonwords that are likely not nonwords) found in the SPAML stimuli after data collection and during the setup for part two of the SPAML. 
+
+**The data and stimuli in the v1.0.3 release are unchanged: they show what
 participants saw.** Use the tables to exclude or respell items in your own
 analysis, or when reusing the stimuli.
 
@@ -18,5 +19,3 @@ analysis, or when reusing the stimuli.
   form that was shown.
 
 Priming scores use pairs of real words, so the nonword rows do not affect them.
-Many replacements have not been checked by a speaker of the language. Ukrainian
-and Finnish rows are left out because this release has no priming data for them.
